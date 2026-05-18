@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, World!</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffe6f0;
+      font-family: sans-serif;
+    }
+
+    #mango{
+      padding: 20px 40px;
+      font-size: 24px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d88;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    #mango:hover{
+      transform: scale(1.1);
+      background: #ff1f66;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div class="container">
+    <button id="mango">
+      กลับมานะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะะ
+    </button>
+  </div>
+
+  <script>
+    const mango = document.getElementById("mango");
+
+    mango.addEventListener("click", () => {
+      window.location.href = "home.html";
+    });
+  </script>
+
+</body>
+</html>
